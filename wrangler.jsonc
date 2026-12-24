@@ -16,7 +16,7 @@
       "database_name": "psm-panel",
       // No database_id: the Deploy to Cloudflare button (or `wrangler deploy`)
       // creates the database, and the Worker creates its own tables.
-      "migrations_dir": "migrations"
+      "migrations_dir": "migrations","database_id": "1cf3a907-8a4e-4ef1-9edd-9b7950a15f61"
     }
   ],
   // Run the Worker near its D1 database rather than near each visitor: a page
